@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "Dragon Ball FighterZ",
+    "precio": 30,
+    "imagen": "img/dbfz.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Hollow Knight: Silksong",
+    "precio": 20,
+    "imagen": "img/hkss.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Black Desert Online",
+    "precio": 30,
+    "imagen": "img/bdo.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Call of Duty",
+    "precio": 60,
+    "imagen": "img/cod.jpg"
+  }
+]

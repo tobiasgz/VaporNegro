@@ -1,0 +1,158 @@
+/* Base */
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  background-color: #171a21;
+  background-size: cover;
+  color: #fff;
+  background-attachment: fixed;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* títulos principales */
+h1,
+h2,
+h3 {
+  color: #fff;
+}
+
+/* Encabezado y pie */
+header,
+footer {
+  background-color: #232730;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Navegación */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+nav li {
+  margin: 0.5rem 1rem;
+}
+
+nav a {
+  color: #adadad;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #1b2838;
+}
+
+/* Cards de productos */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  background-color: #2a3f5f;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 250px;
+  text-align: center;
+  border: 2px solid #fff;
+
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  color: #fff;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #2a3f5f;
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: auto;
+  width: 100%;
+}
+
+/* Campos de entrada */
+input,
+textarea {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+  border: 2px solid #4caf50;
+}
+
+/* Responsive: móviles */
+@media (max-width: 600px) {
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  form {
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  header,
+  footer {
+    padding: 0.5rem;
+  }
+
+  body {
+    background-attachment: scroll;
+    /* mejora en móviles */
+  }
+}
+
+/* Responsive: tablets */
+@media (max-width: 900px) {
+  .card {
+    max-width: 300px;
+  }
+
+  .grid-reseñas {
+    grid-template-columns: 1fr;
+  }
+}
